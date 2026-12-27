@@ -1,0 +1,30 @@
+# Created with GVAKey release packaging
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.6.0.schema.json
+
+PackageIdentifier: toilanguyen2910.GVAKey
+PackageVersion: 1.1.4
+PackageLocale: vi-VN
+Publisher: toilanguyen2910
+PublisherUrl: https://github.com/toilanguyen2910
+PublisherSupportUrl: https://github.com/toilanguyen2910/GVAKey/issues
+Author: toilanguyen2910
+PackageName: GVAKey
+PackageUrl: https://github.com/toilanguyen2910/GVAKey
+License: MIT
+LicenseUrl: https://github.com/toilanguyen2910/GVAKey/blob/main/LICENSE
+Copyright: Copyright (c) 2026 toilanguyen2910
+ShortDescription: Bộ gõ 3-trong-1 nhẹ cho Windows (Đức, Việt, Anh) trên bàn phím US QWERTY kèm từ điển der/die/das offline.
+Description: |-
+  GVAKey tích hợp bộ gõ Tiếng Đức (Smart Telex-DE, Phím Đức US-Safe không đảo Y/Z, Telex kiểu Việt, phím tắt Right Alt ở mọi chế độ), Tiếng Việt (Telex/VNI kèm tự khôi phục từ tiếng Anh ngay giữa từ) và Tiếng Anh trong cùng một file .exe không xung đột hook. Đi kèm từ điển 918 danh từ Đức A1-B2 offline hỗ trợ tra số nhiều và số nhiều cách 3 có đọc phát âm, bảng gõ tắt, thanh ký tự nổi (có §), hình nền tùy biến phong cách Braun, cảnh báo xung đột EVKey/UniKey và nút kiểm tra/tự cập nhật có xác thực SHA-256.
+Tags:
+- tieng-duc
+- tieng-viet
+- bo-go
+- ban-phim
+- unikey
+- windows
+ReleaseNotes: |-
+  Bản phát hành v1.1.4 (1.855 bài kiểm thử tự động): thêm cảnh báo nhẹ có thể ẩn khi phát hiện EVKey/UniKey chạy song song, thêm công tắc bật/tắt tự kiểm tra cập nhật nền trong tab Hệ thống, nâng cấp từ điển der/die/das offline hỗ trợ tra số nhiều, số nhiều cách 3 (-n) và mạo từ biến cách, đồng thời sửa lỗi hiển thị công tắc trên các tab ẩn ban đầu.
+ReleaseNotesUrl: https://github.com/toilanguyen2910/GVAKey/releases/tag/v1.1.4
+ManifestType: locale
+ManifestVersion: 1.6.0
